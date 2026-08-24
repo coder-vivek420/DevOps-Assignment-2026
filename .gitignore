@@ -1,0 +1,16 @@
+# Private keys
+*.pem
+*.key
+
+# Terraform variables and state
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Terraform crash/log files
+crash.log
+crash.*.log
+
+# OS/editor files
+.DS_Store

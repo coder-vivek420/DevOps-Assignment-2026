@@ -1,0 +1,5 @@
+XXX.XXX.XXX.XXX - - [26/Jul/2026] "GET /index.html HTTP/1.1" 200
+XXX.XXX.XXX.XXX - - [26/Jul/2026] "GET /login HTTP/1.1" 500
+XXX.XXX.XXX.XXX - - [26/Jul/2026] "GET /home HTTP/1.1" 200
+XXX.XXX.XXX.XXX - - [26/Jul/2026] "GET /api HTTP/1.1" 500
+XXX.XXX.XXX.XXX - - [26/Jul/2026] "GET /about HTTP/1.1" 404

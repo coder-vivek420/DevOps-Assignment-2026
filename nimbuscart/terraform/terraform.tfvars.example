@@ -1,0 +1,9 @@
+# Copy this to terraform.tfvars and fill in real values. Never commit
+# terraform.tfvars with a real db_password to version control.
+
+region            = "ap-south-1"
+my_ip             = "203.0.113.10/32"   # replace with `curl -s ifconfig.me` + /32
+key_name          = "nimbuscart-key"     # must already exist in your AWS account
+private_key_path  = "~/.ssh/nimbuscart-key.pem"
+
+db_password       = "REPLACE_ME_WITH_A_STRONG_PASSWORD"

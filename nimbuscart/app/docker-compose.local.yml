@@ -1,0 +1,30 @@
+# Used ONLY for Task A local testing, before touching AWS.
+# docker compose -f docker-compose.local.yml up --build
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: nimbuscart
+      POSTGRES_USER: nimbuscart
+      POSTGRES_PASSWORD: nimbuscart
+    volumes:
+      - nimbuscart_db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  api:
+    build: ./api
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_NAME: nimbuscart
+      DB_USER: nimbuscart
+      DB_PASSWORD: nimbuscart
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+volumes:
+  nimbuscart_db_data:

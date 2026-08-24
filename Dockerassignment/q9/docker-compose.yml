@@ -1,0 +1,17 @@
+services:
+
+  mysql:
+    image: mysql:8
+    container_name: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+
+  java-app:
+    build: .
+    container_name: java-app
+    ports:
+      - "8081:8080"
+    depends_on:
+      - mysql
